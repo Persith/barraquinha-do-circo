@@ -419,7 +419,7 @@ const GLAB={ant:'Antiguidade',basic:'Item básico',up:'Melhoria',esp:'Especial d
 const grpOf=n=>CATI[n]&&CATI[n].g==='neutral'?'neu':BYN[String(n).toLowerCase()]?'ant':CATI[n]?(CATI[n].k==='antique'?'ant':IGRP[CATI[n].g]||'basic'):'basic';
 const findTxt=n=>norm(n+' '+nm(n)+' '+(CATI[n]?CATI[n].a:''));
 const hdr=(t,s)=>`<header class="top">${HASPIX?'<button class="don" data-a="donate" aria-label="Doe para apoiar o projeto"><span>☕</span><em>Apoie</em></button>':''}<h1>${t}</h1><p>${s}</p></header>`;
-const PIX='__PIX__';const HASPIX=PIX&&!PIX.startsWith('__');
+const PIX='28273a0e-e9a8-4773-837a-de6793453bf3';const HASPIX=PIX&&!PIX.startsWith('__');
 function sheetDonate(){return `<div class="dn"><div class="cup">☕</div><h2>Me paga um café?</h2>
  <p>Oi! Eu sou o desenvolvedor da <b>Barraquinha do Circo</b>. Fiz esse app sozinho, nas horas vagas, pra ajudar a galera a sobreviver ao Circo da Loucura (e a parar de errar receita no meio da run 😅).</p>
  <p>Ele é grátis e vai continuar sendo. Se ele te ajudou a montar aquela antiguidade certinha ou a ganhar do Cogliacci, considera doar <b>o valor que quiser</b>: um café, um pão de queijo, um Baby Roshan imaginário… Toda ajuda mantém o projeto vivo e cheio de novidades!</p>
