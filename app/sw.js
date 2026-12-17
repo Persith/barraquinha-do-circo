@@ -1,5 +1,5 @@
 // Offline cache: app shell first, Steam CDN images and Google Fonts cached on first use.
-const V = 'barraquinha-0ba3398044';
+const V = 'barraquinha-134456877f';
 const SHELL = ['index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
